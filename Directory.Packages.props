@@ -17,8 +17,8 @@
 
   <!-- Terceiros -->
   <ItemGroup>
-    <PackageVersion Include="AWSSDK.SimpleNotificationService" Version="4.0.100.20" />
-    <PackageVersion Include="AWSSDK.SQS" Version="4.0.100.20" />
+    <PackageVersion Include="AWSSDK.SimpleNotificationService" Version="4.1.0.2" />
+    <PackageVersion Include="AWSSDK.SQS" Version="4.1.0.2" />
     <PackageVersion Include="Azure.Messaging.ServiceBus" Version="7.21.0" />
     <PackageVersion Include="BenchmarkDotNet" Version="0.15.8" />
     <PackageVersion Include="Microsoft.Extensions.Configuration" Version="10.0.15" />
@@ -38,7 +38,7 @@
     <PackageVersion Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="10.0.15" />
     <PackageVersion Include="Polly.Core" Version="8.9.1" />
     <PackageVersion Include="RabbitMQ.Client" Version="7.2.2" />
-    <PackageVersion Include="TUnit" Version="1.83.0" />
+    <PackageVersion Include="TUnit" Version="1.87.12" />
   </ItemGroup>
 
   <!-- EF Core e Npgsql acompanham o .NET 10 (LTS), único alvo dos pacotes -->
@@ -46,7 +46,7 @@
     <PackageVersion Include="Microsoft.EntityFrameworkCore.InMemory" Version="10.0.15" />
     <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="10.0.15" />
     <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.15" />
-    <PackageVersion Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.3" />
+    <PackageVersion Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.4" />
   </ItemGroup>
 
   <!--
