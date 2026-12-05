@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Configurações de build, segurança e metadados comuns: ..\Directory.Build.props -->
+
+  <PropertyGroup>
+    <RootNamespace>TEC.Messaging.SqlServer</RootNamespace>
+    <Description>Outbox e Inbox do TEC.Messaging no SQL Server com EF Core: eventos de domínio gravados na mesma transação do agregado, reserva de lotes sem disputa entre processos e administração das mensagens com falha.</Description>
+    <PackageTags>messaging;outbox;inbox;sqlserver;entityframework;domain-events;tec</PackageTags>
+    <!--
+      Native AOT: desligado de propósito. EF Core (modelo dinâmico, expressões compiladas) não é compatível com
+      trimming/AOT. Os demais analisadores de segurança continuam valendo como erro.
+    -->
+    <IsAotCompatible>false</IsAotCompatible>
+  </PropertyGroup>
+
+  <!-- EF Core 10.x, versão no Directory.Packages.props -->
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TEC.Messaging\TEC.Messaging.csproj" />
+  </ItemGroup>
+
+</Project>
